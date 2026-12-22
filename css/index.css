@@ -265,3 +265,43 @@ font-weight:300;
 
 
 }
+
+/* Nombre del proyecto bajo cada imagen de la portada */
+.info{
+    text-align:center;
+}
+
+.info h3{
+    margin-top:0.5rem;
+    font-size:1.05rem;
+}
+
+.info h3 a{
+    color:var(--texto);
+    text-decoration:none;
+}
+
+.info h3 a:hover{
+    color:var(--enlace);
+}
+
+.info li{
+    margin-top:0.1rem;
+    color:#707070;
+}
+
+.pie{
+    color:#707070;
+}
+
+.pie a{
+    color:var(--enlace);
+}
+
+@media only screen and (max-width: 500px){
+    body #navegacion .grid a{
+        margin-inline:0.12rem;
+        padding-inline:0.65rem;
+        font-size:0.92rem;
+    }
+}

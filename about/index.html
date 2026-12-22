@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Jaim3</title>
+    <title>About – Jaime López</title>
+    <meta name="description" content="Jaime López is Head of Brand &amp; Product Design at Cake Labs. Based in Madrid, he designs brands and interfaces.">
 
     
     <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png?v=/favicon/favicon.ico">
@@ -22,17 +23,17 @@
     
     <meta property="og:url" content="https://jaim3.com/about/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Jaim3">
-    <meta property="og:description" content="Portfolio de diseño de Jaime López">
-    <meta property="og:image" content='/images/og_image.png'>
+    <meta property="og:title" content="About – Jaime López">
+    <meta property="og:description" content="Jaime López is Head of Brand &amp; Product Design at Cake Labs. Based in Madrid, he designs brands and interfaces.">
+    <meta property="og:image" content="https://jaim3.com/img/og/default.jpg">
 
     
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="https://jaim3.com/">
     <meta property="twitter:url" content="https://jaim3.com/about/">
-    <meta name="twitter:title" content="Jaim3">
-    <meta name="twitter:description" content="Portfolio de diseño de Jaime López">
-    <meta name="twitter:image" content='/images/og_image.png'>
+    <meta name="twitter:title" content="About – Jaime López">
+    <meta name="twitter:description" content="Jaime López is Head of Brand &amp; Product Design at Cake Labs. Based in Madrid, he designs brands and interfaces.">
+    <meta name="twitter:image" content="https://jaim3.com/img/og/default.jpg">
 
 
     
@@ -98,141 +99,129 @@
     
 
 <style>
-    .contenedor {
-        margin: auto;
-        width: min(600px, 90%);
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
+    .about{
+        max-width:min(38rem, 100vw - 2.5rem);
+        margin-inline:auto;
+        padding-block:3rem 8rem;
+        color:var(--texto);
     }
 
-    .cabecera {
-        margin: auto;
+    .intro{ text-align:center; }
 
+    .foto{
+        width:130px;
+        height:130px;
+        margin:0 auto 1.2rem;
+        border:3px solid white;
+        border-radius:50%;
+        box-shadow:0px 5px 10px rgba(0,0,0,0.1);
+        object-fit:cover;
     }
 
-    .foto {
-        display: flex;
-        align-items: center; 
-        height: 100px;
-        grid-area: foto;
-        padding-left: 5px;
-        margin: auto;        
+    .intro h1{ font-size:1.8rem; line-height:1.3; font-weight:bold; }
+    .intro h2{ color:#707070; }
+
+    .bio{ margin-block:2.5rem; }
+
+    .bio p{
+        margin-bottom:1rem;
+        font-size:1.05rem;
+        line-height:1.6;
+        color:#3a3a3a;
     }
 
-    .marco {
-        --dimension: 90px;
-        width: var(--dimension);
-        height: var(--dimension);
-        border-radius: 1000px;
-        background-color: rgba(100, 149, 237, 0.08);
-        overflow: hidden;
-        margin: auto;
+    .about p a, .linea a{ color:var(--enlace); }
+
+    .grilla{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:10px;
     }
 
-    p.parrafo {
-        line-height: 1.5;
-        font-size: 0.85rem;
-        grid-area: parrafo;
-        margin: auto;
-        max-width: 55ch;
-        padding-block: 20px 30px;
+    .grilla a{
+        display:grid;
+        place-items:center;
+        height:44px;
+        min-width:44px;
+        border-radius:1000px;
+        background-color:var(--enlace-bg);
+        text-decoration:none;
+        transition:filter 300ms;
     }
 
-    .titular {
-        height: 80px;
-        background-color: none;
-        margin: auto;
-        text-align: center;
-        display: flex;
-        align-items: center;
-        grid-area: titular;
-        width: 100%;
+    .grilla a.contacto{
+        padding-inline:1.3rem;
+        background-color:var(--enlace);
+        color:white;
     }
 
-    .titular h1 {
-        display: block;
-        color: var(--texto);
-        font-size: 1.5rem;
+    .grilla a:hover{ filter:brightness(95%); }
+
+    .trayectoria{ margin-top:4.5rem; }
+
+    .trayectoria > h2{
+        margin-bottom:1.8rem;
+        font-size:1.35rem;
+        font-weight:bold;
     }
 
-    .titular h2 {
-        display: block;
-        font-weight: 400;
-        font-size: 1rem;
-        color: var(--texto);
-        opacity: 40%;
+    .linea{ list-style:none; }
+
+    .linea > li{
+        position:relative;
+        max-width:none;
+        padding:0 0 2.8rem 2rem;
     }
 
-     
-    .grilla {
-        margin: auto;
-        display: flex;
-        justify-content: center;  
-        gap: 10px;  
-        align-items: center;
+    /* línea y punto */
+    .linea > li::before{
+        content:"";
+        position:absolute;
+        left:5px;
+        top:0.7rem;
+        bottom:-0.7rem;
+        width:2px;
+        background-color:#e3e6ee;
     }
 
-    .grilla a {
-        padding: 10px 15px;
-        background-color: rgba(100, 149, 237, 0.08);
-        border-radius: 1000px;
-        border: 0px solid rgba(100, 149, 237, 0.2);
-        cursor: pointer;
-        color: var(--enlace);
-        text-decoration: none;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+    .linea > li:last-child{ padding-bottom:0; }
+    .linea > li:last-child::before{ display:none; }
 
-        transition: 300ms all ease-in-out;
+    .linea > li::after{
+        content:"";
+        position:absolute;
+        left:0;
+        top:0.45rem;
+        width:12px;
+        height:12px;
+        border-radius:50%;
+        border:2px solid #b9c0d0;
+        background-color:var(--bg);
     }
 
-    .grilla a:hover {
-        background-color: var(--enlace-hover-bg);
-        color: white;
+    .linea > li.actual::after{
+        border-color:var(--enlace);
+        background-color:var(--enlace);
     }
 
-    a.icon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        
-        padding: 10px;
+    .linea h3{ font-size:1.1rem; font-weight:bold; line-height:1.4; }
+    .linea .donde{ color:#3a3a3a; }
+    .linea .fecha{ font-size:0.88rem; color:#707070; }
 
-        height: 40px;
-        aspect-ratio: 1;
-        
-        background-color: transparent;
-        border-radius: 1000px;
-        cursor: pointer;
- 
+    .linea p.texto{ margin-top:0.6rem; line-height:1.55; color:#555; }
+
+    /* puestos o proyectos dentro de una misma entrada */
+    .sub{ list-style:none; margin-top:1.1rem; }
+    .sub li{
+        max-width:none;
+        margin-bottom:1.3rem;
+        padding-left:1rem;
+        border-left:2px solid #e3e6ee;
     }
-
-    a.icon:hover {
-        background-color: var(--enlace-bg);
-        border: 1px solid var(--enlace);
-    }
-
-    .grilla a.s {
-        background-color: var(--enlace);
-        color: white;
-    }
-
-    .grilla a.s:hover {
-        background-color: #222;
-    }
-
-    
-
-    @media only screen and (max-width: 600px) {
-
-        .cabecera {
-            max-width: 80vw;
-            box-shadow: none;
-        }
-    }
+    .sub li:last-child{ margin-bottom:0; }
+    .sub b{ display:block; font-weight:600; }
+    .sub p.texto{ margin-top:0.25rem; }
 </style>
 
 <div class="wrap" style="max-width:600px; margin-inline:auto; padding-block:3rem">
@@ -309,11 +298,11 @@
 </style>
 
 <div class="grid-container">
-    <a class="button" href="javascript:window.history.back();">
+    <a class="button" href="../" aria-label="Back" onclick="if(document.referrer.startsWith(location.origin)){history.back();return false}">
         <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M15 6l-6 6l6 6" /></svg>
     </a>
 
-    <a class="button" href="../">
+    <a class="button" href="../" aria-label="Home">
         <svg class="logo" fill="currentColor" viewBox="0 0 136.83 52.46"><defs><style></style></defs><g id="Capa_2" data-name="Capa 2"><g id="Capa_1-2" data-name="Capa 1"><path class="cls-1" d="M30.86,0H41.15V31.89c0,11.83-8.75,20.57-20.58,20.57S0,43.72,0,31.89H10.29c0,6.17,4.42,10.8,10.28,10.8s10.29-4.63,10.29-10.8Z"/><path class="cls-1" d="M78.7,0H89V31.89c0,11.83-8.74,20.57-20.57,20.57S47.84,43.72,47.84,31.89H58.13c0,6.17,4.42,10.8,10.29,10.8S78.7,38.06,78.7,31.89Z"/><path class="cls-1" d="M126.55,0h10.28V31.89c0,11.83-8.74,20.57-20.57,20.57S95.69,43.72,95.69,31.89H106c0,6.17,4.43,10.8,10.29,10.8s10.29-4.63,10.29-10.8Z"/></g></g></svg>
     </a>
 
@@ -322,37 +311,99 @@
 
 </div>
 
-<div class="contenedor">
-    <div class="cabecera">
-        <div class="foto">
-            <div class="marco" style="border:3px solid white; box-shadow: 0px 5px 10px rgba(0,0,0,0.1)">
-                <img style="width:100%" src="../img/jaime.webp">
-            </div>
-        </div>
+<main class="about">
+    <section class="intro">
+        <img class="foto" src="../img/profile.webp" alt="Line drawing of a bird in flight" width="130" height="130">
+        <h1>Jaime López</h1>
+        <h2>Head of Brand &amp; Product Design at <a href="https://cakewallet.com" style="color:var(--enlace); text-decoration:none;">Cake Labs</a><br>Madrid, Spain</h2>
+    </section>
 
-        <div class="titular">
-            <div style="width:100%;">
-                <h1>Jaime López</h1>
-                <h2>Visual Designer - Madrid, Spain</h2>
-            </div>
-        </div>
+    <section class="bio">
+        <p>I design brands and interfaces. I lead brand and product design at Cake Labs, makers of Cake Wallet and Radar Chat, and also take on freelance work.</p>
+        <p>I trained as a designer and as an architect, and have worked professionally as both.</p>
+        <p>I care about technology and digital rights. I research and write about them, and contribute to open-source software.</p>
+    </section>
 
-        <p class="parrafo" style="color:#333;">
-            👤 Multi-designer specialized in branding and graphic work. Highly effective when working in visual design for products and promotional communications, as well as developing interfaces and front-ends <br><br> 📖 From studies, Designer and Architect, with professional experience in both sectors <br><br> ❤️ Passionate about technology and digital rights. I research and write about those topics at length and contribute to open-source software
-        </p>
-
-        <div class="grilla">
-            
-            <a href="mailto:info@jaim3.com">Contact</a>
-            <a class="icon" href="https://www.linkedin.com/in/jaim3">
-                <img src="../img/icons/linkedin.svg">
-            </a>
-            <a class="icon" href="https://github.com/jaimtres">
-                <img src="../img/icons/github.svg">
-            </a>
-        </div>
+    <div class="grilla">
+        <a class="contacto" href="mailto:info@jaim3.com">Contact</a>
+        <a href="https://www.linkedin.com/in/jaim3">
+            <img src="../img/icons/linkedin.svg" alt="LinkedIn" width="22" height="22">
+        </a>
+        <a href="https://github.com/jaimtres">
+            <img src="../img/icons/github.svg" alt="GitHub" width="22" height="22">
+        </a>
     </div>
-</div>
+
+    <section class="trayectoria">
+        <h2>Timeline</h2>
+
+        <ol class="linea">
+            <li class="actual">
+                <h3>Cake Labs</h3>
+                <div class="donde">Remote</div>
+                <div class="fecha">April 2025 – Present</div>
+                <ul class="sub">
+                    <li><b>Head of Brand &amp; Product Design</b><span class="fecha">April 2026 – Present</span><p class="texto">Also leading branding and UX/UI for Radar Chat, a new private messenger based on Signal that integrates Bitcoin payments.</p></li>
+                    <li><b>Creative Lead</b><span class="fecha">April 2025 – April 2026</span><p class="texto">Led the full redesign of all Cake product brands and apps. UX/UI and visuals, including marketing and international events like the Bitcoin conferences in Las Vegas, Hong Kong, Prague and Amsterdam.</p></li>
+                </ul>
+            </li>
+            <li class="actual">
+                <h3>Freelance Designer</h3>
+                <div class="donde">JJJ Design</div>
+                <div class="fecha">2021 – Present</div>
+                <p class="texto">Branding, Visual and UX design for clients like:</p>
+                <ul class="sub">
+                    <li><b>NewPipe</b><span class="fecha">December 2026 – Present</span><p class="texto">UX design for an open-source media frontend for Android.</p></li>
+                    <li><b>Molly</b><span class="fecha">October 2024 – April 2025</span><p class="texto">Lead Designer. Brand, website and UI redesign for an open-source private messenger based on Signal.</p></li>
+                    <li><b>Cupcake</b><span class="fecha">October 2024</span><p class="texto">Branding for the offline crypto wallet by Cake Labs.</p></li>
+                    <li><b>RiMusic</b><span class="fecha">October 2024</span><p class="texto">Branding for an open-source music player for Android.</p></li>
+                </ul>
+            </li>
+            <li>
+                <h3>Creative and Brand Director</h3>
+                <div class="donde">Atlas Folks</div>
+                <div class="fecha">May 2024 – April 2025</div>
+                <p class="texto">Helped launch a startup around preschool education and get its first product ready for market.</p>
+            </li>
+            <li>
+                <h3>Founder and Project Manager</h3>
+                <div class="donde"><a href="../projects/baoteca/">Baoteca</a></div>
+                <div class="fecha">2021 – January 2025</div>
+                <p class="texto">Educational project around open-source software and digital rights.</p>
+            </li>
+            <li>
+                <h3>Graphic Designer, Marketing</h3>
+                <div class="donde">Más que un Caramelo - C&amp;CH</div>
+                <div class="fecha">September 2023 – April 2024</div>
+                <p class="texto">Creative for product and marketing at the biggest promotional sweets and chocolates company in Spain. See the <a href="../projects/newsletters/">newsletters</a> and <a href="../projects/mockups/">product mockups</a>.</p>
+            </li>
+            <li>
+                <h3>Graphic Designer</h3>
+                <div class="donde">Caramelos Vinuesa</div>
+                <div class="fecha">September 2023 – April 2024</div>
+                <p class="texto">Weekly newsletters, designed and published with their marketing department.</p>
+            </li>
+            <li>
+                <h3>Illustrator and Designer</h3>
+                <div class="donde"><a href="../projects/frontera/">Frontera Ediciones</a></div>
+                <div class="fecha">December 2020 – 2024</div>
+                <p class="texto">Occasional collaborator, making cover proposals and digital illustrations for books.</p>
+            </li>
+            <li>
+                <h3>Junior Architect</h3>
+                <div class="donde">Funcionable Arquitectura</div>
+                <div class="fecha">June 2022 – April 2023</div>
+                <p class="texto">Architectural projects in all their phases, CAD drawing, 3D modeling in Revit and layout for print.</p>
+            </li>
+            <li>
+                <h3>Graphic Design Intern</h3>
+                <div class="donde">Universidad Rey Juan Carlos</div>
+                <div class="fecha">February 2021 – July 2021</div>
+                <p class="texto">Video editing, motion graphics and illustration for print.</p>
+            </li>
+        </ol>
+    </section>
+</main>
 
   </div>
 </body>

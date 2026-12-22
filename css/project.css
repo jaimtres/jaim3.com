@@ -150,3 +150,11 @@ svg.icon{
 }
 
 
+
+
+/* Aire entre la barra superior y el título */
+@media only screen and (min-width: 601px){
+    .wrap{
+        padding-top:3.5rem;
+    }
+}
